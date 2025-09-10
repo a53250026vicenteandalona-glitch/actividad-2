@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <style>
+    body {
+      background-color: #8DE2FC; /* Color de fondo */
+      color: #333333; /* Color del texto */
+      font-family:Poppins;
+    }
+</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administración de Empresas</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #95a9d7;
+            color: #333;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        h1 {
+            color: #2c3e50;
+        }
+        h2 {
+            color: #34495e;
+        }
+        img {
+            width: 300px;
+            border-radius: 8px;
+            margin: 10px;
+            display: block;
+        }
+        form {
+            background-color: rgb(255, 255, 255);
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+            max-width: 400px;
+            margin: auto;
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+        input, textarea, select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 5px;
+            border: 1px solid #9fb7e8;
+        }
+        button {
+            background-color: #9ed2e9;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+        button:hover {
+            background-color: #a3d9e9;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Administración de Empresas</h1>
+</header>
+
+<h2>¿Qué es la Administración de Empresas?</h2>
+<p>La Administración de Empresas es la disciplina que se encarga de planificar, organizar, dirigir y controlar los recursos de una empresa para lograr sus objetivos de manera eficiente.</p>
+<img src="Negocios 1.jpeg">
+
+<h2>Funciones Principales</h2>
+<p>Las funciones principales incluyen la gestión de recursos humanos, financieros, materiales y tecnológicos para asegurar la competitividad de la organización.</p>
+<img src="Negocios 3.jpeg">
+
+<h2>Importancia de la Administración</h2>
+<p>Es fundamental para el éxito de cualquier organización, ya que permite optimizar procesos, reducir costos y aumentar la rentabilidad.</p>
+<img src="Negocios 2.jpeg">
+
+<h2>Formulario de Opinión</h2>
+<form>
+    <label for="nombre">1. ¿Cuál es tu nombre?</label>
+    <input type="text" id="nombre" name="nombre" required>
+
+    <label for="edad">2. ¿Cuál es tu edad?</label>
+    <input type="number" id="edad" name="edad" required>
+
+    <label for="area">3. ¿Qué área de la administración te interesa más?</label>
+    <select id="area" name="area">
+        <option value="finanzas">Finanzas</option>
+        <option value="recursos humanos">Recursos Humanos</option>
+        <option value="marketing">Marketing</option>
+        <option value="operaciones">Operaciones</option>
+    </select>
+
+    <label for="importancia">4. ¿Por qué crees que la administración es importante?</label>
+    <textarea id="importancia" name="importancia" rows="3"></textarea>
+
+    <label>5. ¿Te gustaría estudiar Administración de Empresas?</label>
+    <input type="radio" name="gusto" value="sí"> Sí
+    <input type="radio" name="gusto" value="no"> No
+
+    <button type="submit">Enviar</button>
+</form>
+
+</body>
+</html>
